@@ -1,106 +1,219 @@
-<div style="display:flex; align-items:center; justify-content:flex-end; background:#e6d6f7; padding:40px; border-radius:16px; color:#333; font-family:'Poppins',sans-serif; margin-bottom:7px;">
-  
-  <!-- Name and Title -->
-  <div style="text-align:right; margin-right:20px;">
-    <h1 style="margin:0; font-size:2.5em; font-weight:700; color:#4b0082;">Aye Mon San</h1>
-    <h3 style="margin-top:8px; font-weight:500; color:#555;">English Instructor</h3>
-  </div>
 
-  <!-- Photo -->
-  <div style="flex-shrink:0;">
-    <img src="amscvphoto.jpg" alt="Aye Mon San Photo" width="150" style="border-radius:50%; border:4px solid #fff; box-shadow:0 8px 20px rgba(0,0,0,0.2);">
-  </div>
-</div>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cover Letter | Aye Mon San</title>
 
-<div style="display:flex; flex-wrap:wrap; font-family:'Poppins',sans-serif;">
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
 
-  <!-- Sidebar -->
-  <div style="flex:1; min-width:250px; background:#f4f4f4; padding:25px; border-right:1px solid #d0b3f2; line-height:1.6;">
+    body{
+        background:#f4f4f4;
+        font-family:"Times New Roman", Georgia, serif;
+        color:#333;
+        line-height:1.8;
+        padding:50px 20px;
+    }
 
-    <h3 style="color:#4b0082; border-bottom:2px solid #4b0082;"> Contact</h3>
-    <p><b>Phone:</b> 092-396-9849</p>
-    <p><b>Email:</b> <a href="mailto:miayemonsan34@gmail.com" style="color:#4b0082; text-decoration:none;">miayemonsan34@gmail.com</a></p>
-    <p><b>Address:</b> Chiang Mai, Thailand</p>
+    /* Top Pink/Magenta Header Banner Box */
+    header{
+        background-color:#c14b8a;
+        color:#ffffff;
+        padding:50px 60px 45px 60px;
+        max-width:800px;
+        margin:0 auto;
+    }
 
-    <h3 style="color:#4b0082; border-bottom:2px solid #4b0082;"> Personal Info</h3>
-    <ul style="list-style:none; padding:0;">
-      <li><b>Gender:</b> Female</li>
-      <li><b>Age:</b> 27</li>
-      <li><b>Nationality:</b> Myanmar </li>
-      <li><b>Marital Status:</b> Single</li>
-    </ul>
+    header h1{
+        font-size:40px;
+        font-weight:500;
+        margin-bottom:12px;
+        letter-spacing:.5px;
+    }
 
-    <h3 style="color:#4b0082; border-bottom:2px solid #4b0082;"> Languages</h3>
-    <ul>
-      <li>Mon (Native)</li>
-      <li>Burmese (Fluent)</li>
-      <li>English (Proficient)</li>
-      <li>Thai (Intermediate)</li>
-    </ul>
+    .header-contact{
+        font-size:14px;
+        opacity:.95;
+        font-family:Arial, Helvetica, sans-serif;
+    }
 
-    <h3 style="color:#4b0082; border-bottom:2px solid #4b0082;"> Skills</h3>
-    <ul>
-      <li>Communication & Presentation</li>
-      <li>Presentation and Public Speaking</li>
-      <li>Teamwork & Leadership</li>
-      <li>Active Listening</li>
-      <li>Adaptability</li>
-      <li>Classroom Management</li>
-      <li>Cross-cultural Understanding</li>
-    </ul>
+    .header-contact p{
+        margin-bottom:5px;
+    }
 
-    <h3 style="color:#4b0082; border-bottom:2px solid #4b0082;"> Certificates</h3>
-    <ul>
-      <li>Teaching English to Refugee and Diplaced Learner</li>
-      <li>Business Knowledge Sharing Workshop</li>
-      <li>Career Planning and Job Search</li>
-      <li>Mon Intensive English Program</li>
-      <li>General English Elementary Level</li>
-      <li>High School Certificate</li>
-    </ul>
-  </div>
+    .header-contact a{
+        color:#ffffff;
+        text-decoration:none;
+    }
 
-  <!-- MAIN CONTENT -->
-  <div style="flex:2; min-width:300px; background:#e6d6f7; padding:30px 40px; line-height:1.6;">
+    .header-contact a:hover{
+        text-decoration:underline;
+    }
 
-    <h3 style="color:#4b0082; border-bottom:3px solid #d0b3f2;">Career Objective</h3>
-    <p>Motivated and passionate English Communication student with strong interest in teaching, intercultural communication, and lifelong learning. Experienced in volunteer teaching and community education projects. Dedicated to fostering inclusive and engaging learning environments that encourage students to develop linguistic and cultural competence.</p>
+    /* Main Document Body Box */
+    .document-container{
+        max-width:800px;
+        margin:0 auto;
+        background:#ffffff;
+        padding:60px 60px 80px;
+        box-shadow:0 4px 12px rgba(0,0,0,.04);
+    }
 
-    <h3 style="color:#4b0082; border-bottom:3px solid #d0b3f2;"> Work Experience</h3>
-    <p><b>Freelance English Tutor (Online)</b> (Sep 2024 – Jul 2025)</p>
-    <ul>
-      <li>Provided one-on-one and group English lessons to learners from diverse backgrounds</li>
-      <li>Focused on improving conversation, grammar, and pronunciation through interactive sessions</li>
-    </ul>
+    /* Date */
+    .date-block{
+        margin-bottom:35px;
+        font-size:15px;
+        color:#2b2b2b;
+    }
 
- <p><b> General English Teacher, Poy English Program</b> (2025 - 2026)</p>
-    <ul>
-      <li>Teaching English to Online English Learners and promoting welcoming and inclusive eduction</li>
-      <li> Intergrating practical speaking conversation and grammar</li>
-    </ul>
+    /* Recipient */
+    .recipient-block{
+        margin-bottom:35px;
+        font-size:15px;
+        color:#111;
+    }
 
-    <p><b>Accountant — Nay La Kabar Co., Ltd</b> (Nov 2018 – Jan 2019)</p>
-    <ul>
-      <li>Handled financial records and assisted in preparing daily reports.</li>
-      <li>Reconciled invoices and monitored company expenses.</li>
-      <li>Assisted in preparing monthly financial statements and summaries.</li>
-    </ul>
+    .recipient-block .hiring-title{
+        font-weight:bold;
+        font-family:Arial, Helvetica, sans-serif;
+        margin-bottom:2px;
+    }
 
-    <p><b>Volunteer Teacher — Chiang Rai Kindergarten</b> (Jan 2025)</p>
-    <ul>
-      <li>Assisted in school improvement projects and English-related activities.</li>
-      <li>Organized fun and educational activities to enhance student engagement.</li>
-      <li>Supported teachers in lesson planning and classroom management.</li>
-    </ul>
+    /* Subject */
+    .subject{
+        font-weight:bold;
+        font-size:16px;
+        margin-bottom:30px;
+        font-family:Arial, Helvetica, sans-serif;
+    }
 
-    <h3 style="color:#4b0082; border-bottom:3px solid #d0b3f2;">Education</h3>
-    <p>B.A. English Communication Arts; Payap University (2024 – Present)</p>
-    <p>Associate Degree; Mon National College (2021 – 2024)</p>
-    <p>B.A. English; Hpa-An Distant University (2018 – 2019)</p>
+    /* Paragraphs */
+    .letter-content p{
+        margin-bottom:24px;
+        text-align:justify;
+        font-size:15.5px;
+    }
 
-    <h3 style="color:#4b0082; border-bottom:3px solid #d0b3f2;"> Online Presence</h3>
-    <p>LinkedIn</p>
-    <p>www.linkedin.com/in/mi-aye-mon-san-328346295</p>
+    /* Closing */
+    .closing-block{
+        margin-top:45px;
+    }
 
-  </div>
+    .signature-line{
+        margin-top:30px;
+        font-size:16px;
+        font-weight:bold;
+    }
+
+    @media(max-width:768px){
+
+        body{
+            padding:20px;
+        }
+
+        header{
+            padding:35px 30px;
+        }
+
+        header h1{
+            font-size:30px;
+        }
+
+        .document-container{
+            padding:40px 30px 60px;
+        }
+
+        .letter-content p{
+            font-size:15px;
+        }
+
+    }
+
+    @media print{
+
+        body{
+            background:#fff;
+            padding:0;
+        }
+
+        header,
+        .document-container{
+            max-width:100%;
+            box-shadow:none;
+        }
+
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- Pink Header -->
+<header>
+
+    <h1>Aye Mon San</h1>
+
+    <div class="header-contact">
+        <p>miayemonsan34@gmail.com &nbsp; | &nbsp; +66 92-396-9849</p>
+        <p>Chiang Mai, Thailand</p>
+    </div>
+
+</header>
+
+<!-- Letter -->
+<div class="document-container">
+
+    <div class="date-block">
+        <strong>Date:</strong> [Insert Date]
+    </div>
+
+    <div class="recipient-block">
+        <p class="hiring-title">The Hiring Committee</p>
+        <p>Wichai Wittaya School</p>
+        <p>Chiang Mai, Thailand</p>
+    </div>
+
+    <div class="subject">
+        Subject: Application for English Teaching Internship
+    </div>
+
+    <div class="letter-content">
+
+        <p>Dear Sir/Madam,</p>
+
+        <p>
+            I am writing to express my sincere interest in the English Teaching Internship at Wichai Wittaya School. I am currently pursuing a Bachelor of Arts in English Communication at Payap University and am seeking the opportunity to further develop my teaching skills in a professional educational setting.
+        </p>
+
+        <p>
+            Throughout my academic journey, I have built a strong foundation in English language communication and language teaching. In addition, I have gained practical experience through online tutoring, volunteer teaching, and community education initiatives. These experiences have strengthened my ability to plan engaging lessons, communicate effectively with learners from diverse backgrounds, and foster a positive, supportive, and learner-centered classroom environment.
+        </p>
+
+        <p>
+            I am passionate about helping students develop confidence in their English communication skills while encouraging active participation and meaningful learning. I believe that every student can succeed when provided with encouragement, inclusivity, and appropriate guidance. I am eager to learn from the experienced teachers at Wichai Wittaya School while contributing my enthusiasm, adaptability, and commitment to supporting students' academic and personal growth.
+        </p>
+
+        <p>
+            I am available to begin my internship in <strong>January</strong> and would be honored to contribute to your school during this period. I am confident that this internship will enable me to strengthen my teaching skills while making a positive contribution to your school community.
+        </p>
+
+        <p>
+            Thank you for considering my application. I have attached my CV for your review and would welcome the opportunity to discuss my application further at your convenience. I look forward to hearing from you.
+        </p>
+
+    </div>
+
+    <div class="closing-block">
+        <p>Yours faithfully,</p>
+
+        <p class="signature-line">
+            Aye Mon San
+        </p>
+    </div>
+
 </div>
